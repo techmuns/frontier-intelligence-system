@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-15",
- "windowStart": "2025-12-15",
+ "generatedAt": "2026-12-21",
+ "windowStart": "2025-12-21",
  "windowMonths": 12,
  "source": "Inc42 Funding Galore weekly roundups",
  "sourceUrl": "https://inc42.com/tag/funding-galore/",
  "summary": {
-  "windowStart": "2025-12-15",
+  "windowStart": "2025-12-21",
   "windowMonths": 12,
-  "totalDeals": 912,
-  "aiDeals": 136,
-  "serviceDeals": 106,
-  "serviceCompanies": 104,
-  "serviceInvestors": 256,
-  "serviceRoundValueUsdMn": 894.9,
-  "serviceDisclosedDeals": 101,
+  "totalDeals": 937,
+  "aiDeals": 138,
+  "serviceDeals": 107,
+  "serviceCompanies": 105,
+  "serviceInvestors": 258,
+  "serviceRoundValueUsdMn": 897.6,
+  "serviceDisclosedDeals": 102,
   "serviceUndisclosedDeals": 5,
   "medianServiceRoundUsdMn": 4,
   "stages": [
@@ -39,7 +39,7 @@
    },
    {
     "stage": "Other",
-    "count": 22
+    "count": 23
    }
   ],
   "monthly": [
@@ -129,10 +129,10 @@
    },
    {
     "month": "2026-12",
-    "all": 43,
-    "ai": 5,
-    "service": 3,
-    "serviceUsdMn": 14.4
+    "all": 68,
+    "ai": 7,
+    "service": 4,
+    "serviceUsdMn": 17.1
    },
    {
     "month": "2926-10",
@@ -151,9 +151,9 @@
    "disclosedBets": 7,
    "roundValueUsdMn": 210,
    "medianRoundUsdMn": 27,
-   "allDeals": 35,
+   "allDeals": 37,
    "aiDeals": 9,
-   "aiShare": 26,
+   "aiShare": 24,
    "stages": [
     {
      "stage": "Seed",
@@ -240,9 +240,9 @@
    "disclosedBets": 6,
    "roundValueUsdMn": 64.3,
    "medianRoundUsdMn": 12.5,
-   "allDeals": 14,
+   "allDeals": 15,
    "aiDeals": 8,
-   "aiShare": 57,
+   "aiShare": 53,
    "stages": [
     {
      "stage": "Pre-seed",
@@ -406,9 +406,9 @@
    "disclosedBets": 5,
    "roundValueUsdMn": 82,
    "medianRoundUsdMn": 15,
-   "allDeals": 29,
+   "allDeals": 31,
    "aiDeals": 6,
-   "aiShare": 21,
+   "aiShare": 19,
    "stages": [
     {
      "stage": "Series A",
@@ -853,9 +853,9 @@
    "disclosedBets": 3,
    "roundValueUsdMn": 33,
    "medianRoundUsdMn": 11.3,
-   "allDeals": 15,
+   "allDeals": 16,
    "aiDeals": 3,
-   "aiShare": 20,
+   "aiShare": 19,
    "stages": [
     {
      "stage": "Seed",
@@ -973,7 +973,7 @@
      "amountUsdMn": 8,
      "stage": "Series A",
      "source": "https://inc42.com/buzz/from-river-mobility-to-blissclub-indian-startups-raised-274-mn-this-week/",
-     "website": "https://www.pinegap.ai/home"
+     "website": "https://www.pinegap.ai/"
     },
     {
      "name": "Atlas",
@@ -1049,9 +1049,9 @@
    "disclosedBets": 2,
    "roundValueUsdMn": 10.3,
    "medianRoundUsdMn": 5.2,
-   "allDeals": 15,
+   "allDeals": 16,
    "aiDeals": 5,
-   "aiShare": 33,
+   "aiShare": 31,
    "stages": [
     {
      "stage": "Pre-seed",
@@ -1087,7 +1087,7 @@
      "amountUsdMn": 8,
      "stage": "Series A",
      "source": "https://inc42.com/buzz/from-river-mobility-to-blissclub-indian-startups-raised-274-mn-this-week/",
-     "website": "https://www.pinegap.ai/home"
+     "website": "https://www.pinegap.ai/"
     }
    ]
   },
@@ -1253,9 +1253,9 @@
    "disclosedBets": 2,
    "roundValueUsdMn": 80,
    "medianRoundUsdMn": 40,
-   "allDeals": 5,
+   "allDeals": 6,
    "aiDeals": 2,
-   "aiShare": 40,
+   "aiShare": 33,
    "stages": [
     {
      "stage": "Seed",
@@ -1606,9 +1606,9 @@
    "disclosedBets": 2,
    "roundValueUsdMn": 14,
    "medianRoundUsdMn": 7,
-   "allDeals": 9,
+   "allDeals": 11,
    "aiDeals": 5,
-   "aiShare": 56,
+   "aiShare": 45,
    "stages": [
     {
      "stage": "Seed",
@@ -1848,7 +1848,7 @@
    "disclosedBets": 2,
    "roundValueUsdMn": 2.7,
    "medianRoundUsdMn": 1.3,
-   "allDeals": 29,
+   "allDeals": 30,
    "aiDeals": 2,
    "aiShare": 7,
    "stages": [
@@ -3545,9 +3545,9 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 12,
    "medianRoundUsdMn": 12,
-   "allDeals": 5,
+   "allDeals": 6,
    "aiDeals": 1,
-   "aiShare": 20,
+   "aiShare": 17,
    "stages": [
     {
      "stage": "Pre-Series A",
@@ -3806,9 +3806,9 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 11,
    "medianRoundUsdMn": 11,
-   "allDeals": 2,
+   "allDeals": 3,
    "aiDeals": 1,
-   "aiShare": 50,
+   "aiShare": 33,
    "stages": [
     {
      "stage": "Other",
@@ -4317,7 +4317,7 @@
      "amountUsdMn": 8,
      "stage": "Series A",
      "source": "https://inc42.com/buzz/from-river-mobility-to-blissclub-indian-startups-raised-274-mn-this-week/",
-     "website": "https://www.pinegap.ai/home"
+     "website": "https://www.pinegap.ai/"
     }
    ]
   },
@@ -4705,9 +4705,9 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 6.3,
    "medianRoundUsdMn": 6.3,
-   "allDeals": 2,
+   "allDeals": 3,
    "aiDeals": 1,
-   "aiShare": 50,
+   "aiShare": 33,
    "stages": [
     {
      "stage": "Seed",
@@ -5401,9 +5401,9 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 3.4,
    "medianRoundUsdMn": 3.4,
-   "allDeals": 10,
+   "allDeals": 11,
    "aiDeals": 1,
-   "aiShare": 10,
+   "aiShare": 9,
    "stages": [
     {
      "stage": "Pre-Series A",
@@ -5836,9 +5836,9 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 3,
    "medianRoundUsdMn": 3,
-   "allDeals": 5,
+   "allDeals": 6,
    "aiDeals": 1,
-   "aiShare": 20,
+   "aiShare": 17,
    "stages": [
     {
      "stage": "Series A",
@@ -5971,6 +5971,64 @@
      "stage": "Seed",
      "source": "https://inc42.com/buzz/from-even-health-to-the-pant-project-indian-startups-raised-over-184-mn-this-week/",
      "website": "https://karta.com/"
+    }
+   ]
+  },
+  {
+   "name": "IAN Alpha Fund",
+   "key": "ianalphafund",
+   "bets": 1,
+   "disclosedBets": 1,
+   "roundValueUsdMn": 2.7,
+   "medianRoundUsdMn": 2.7,
+   "allDeals": 7,
+   "aiDeals": 1,
+   "aiShare": 14,
+   "stages": [
+    {
+     "stage": "Other",
+     "count": 1
+    }
+   ],
+   "firstBet": "2026-12-15",
+   "lastBet": "2026-12-15",
+   "companies": [
+    {
+     "name": "humanizetech.ai",
+     "date": "2026-12-15",
+     "amountUsdMn": 2.7,
+     "stage": "Other",
+     "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+     "website": null
+    }
+   ]
+  },
+  {
+   "name": "IAN Angel Fund",
+   "key": "ianangelfund",
+   "bets": 1,
+   "disclosedBets": 1,
+   "roundValueUsdMn": 2.7,
+   "medianRoundUsdMn": 2.7,
+   "allDeals": 2,
+   "aiDeals": 1,
+   "aiShare": 50,
+   "stages": [
+    {
+     "stage": "Other",
+     "count": 1
+    }
+   ],
+   "firstBet": "2026-12-15",
+   "lastBet": "2026-12-15",
+   "companies": [
+    {
+     "name": "humanizetech.ai",
+     "date": "2026-12-15",
+     "amountUsdMn": 2.7,
+     "stage": "Other",
+     "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+     "website": null
     }
    ]
   },
@@ -7333,7 +7391,7 @@
      "amountUsdMn": 0.6,
      "stage": "Pre-seed",
      "source": "https://inc42.com/buzz/from-ultraviolette-automotive-to-galaxeye-indian-startups-raised-over-203-mn-this-week/",
-     "website": "https://demoverse.ai/"
+     "website": null
     }
    ]
   },
@@ -7362,7 +7420,7 @@
      "amountUsdMn": 0.6,
      "stage": "Pre-seed",
      "source": "https://inc42.com/buzz/from-ultraviolette-automotive-to-galaxeye-indian-startups-raised-over-203-mn-this-week/",
-     "website": "https://demoverse.ai/"
+     "website": null
     }
    ]
   },
@@ -7605,9 +7663,9 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 0.3,
    "medianRoundUsdMn": 0.3,
-   "allDeals": 7,
+   "allDeals": 8,
    "aiDeals": 1,
-   "aiShare": 14,
+   "aiShare": 13,
    "stages": [
     {
      "stage": "Other",
@@ -8370,6 +8428,493 @@
    "isAI": true,
    "aiLayer": "application",
    "isAIService": true,
+   "website": null
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Prozo",
+   "sector": "Logistics",
+   "subsector": "Inventory & Warehousing",
+   "businessModel": "B2B",
+   "amountUsdMn": 36,
+   "amountRaw": "$36 Mn",
+   "roundType": "Series C",
+   "investors": [
+    "L Catterton",
+    "Oister Global"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-18",
+   "name": "Sugar.fit",
+   "sector": "Health Tech",
+   "subsector": "Fitness & Wellness",
+   "businessModel": "B2C",
+   "amountUsdMn": 17,
+   "amountRaw": "$17 Mn",
+   "roundType": "Series B",
+   "investors": [
+    "Bertelsmann India Investments",
+    "Tanglin Venture Partners",
+    "B Capital",
+    "Cult.fit"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Drip Club",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 9,
+   "amountRaw": "$9 Mn",
+   "roundType": "Seed",
+   "investors": [
+    "Peak XV Partners",
+    "Activate",
+    "CRED",
+    "Tanmay Bhat",
+    "Kunal Shah"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Jewelbox",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 3.9,
+   "amountRaw": "$3.9 Mn",
+   "roundType": "Series A",
+   "investors": [
+    "Physis Capital",
+    "Midamas Jewellery",
+    "IPV",
+    "V3 Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Plutas.ai",
+   "sector": "Fintech",
+   "subsector": "Insurtech",
+   "businessModel": "B2B",
+   "amountUsdMn": 1.4,
+   "amountRaw": "$1.4 Mn",
+   "roundType": "Seed",
+   "investors": [
+    "Next Bharat Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Hylan Power One",
+   "sector": "Clean Tech",
+   "subsector": "Climate Tech",
+   "businessModel": "B2B",
+   "amountUsdMn": 1.1,
+   "amountRaw": "$1.1 Mn",
+   "roundType": "",
+   "investors": [
+    "YourNest Venture Capital",
+    "Theia Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-17",
+   "name": "InCore Semiconductors",
+   "sector": "Advanced Hardware",
+   "subsector": "Semiconductors",
+   "businessModel": "B2B",
+   "amountUsdMn": null,
+   "amountRaw": "-",
+   "roundType": "Series A",
+   "investors": [
+    "Enrission India Capital",
+    "Peak XV Partners"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Finova Motors",
+   "sector": "Advanced Hardware",
+   "subsector": "Space Tech",
+   "businessModel": "B2B",
+   "amountUsdMn": null,
+   "amountRaw": "-",
+   "roundType": "Pre-Seed",
+   "investors": [
+    "Inflection Point Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-16",
+   "name": "VyomIC",
+   "sector": "Advanced Hardware",
+   "subsector": "Space Tech",
+   "businessModel": "B2B",
+   "amountUsdMn": 11.5,
+   "amountRaw": "$11.5 Mn",
+   "roundType": "",
+   "investors": [
+    "Rainmatter",
+    "Speciale Invest",
+    "BYT Capital",
+    "DeVC",
+    "GVFL"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-16",
+   "name": "GenWorks Health",
+   "sector": "Health Tech",
+   "subsector": "Medical Equipments",
+   "businessModel": "B2B",
+   "amountUsdMn": 7.1,
+   "amountRaw": "$7.1 Mn",
+   "roundType": "",
+   "investors": [
+    "Somerset Indus Capital Partners",
+    "Evolvence Equity Partners",
+    "Wipro GE Healthcare",
+    "Entero Healthcare Solutions"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-16",
+   "name": "Dynolt",
+   "sector": "Clean Tech",
+   "subsector": "Electric Vehicles",
+   "businessModel": "B2B",
+   "amountUsdMn": 5,
+   "amountRaw": "$5 Mn",
+   "roundType": "Pre-Series A",
+   "investors": [
+    "Transition VC"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-16",
+   "name": "Kello",
+   "sector": "Enterprise Tech",
+   "subsector": "Horizontal SaaS",
+   "businessModel": "B2B",
+   "amountUsdMn": 3.7,
+   "amountRaw": "$3.7 Mn",
+   "roundType": "Seed",
+   "investors": [
+    "Peak XV",
+    "Kunal Shah",
+    "Day Zero Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-16",
+   "name": "Chargze",
+   "sector": "Clean Tech",
+   "subsector": "Electric Vehicles",
+   "businessModel": "B2B",
+   "amountUsdMn": null,
+   "amountRaw": "-",
+   "roundType": "Pre-Seed",
+   "investors": [],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-15",
+   "name": "SOLARA",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 27,
+   "amountRaw": "$27 Mn",
+   "roundType": "",
+   "investors": [
+    "Faering Capital"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Country Delight",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 25,
+   "amountRaw": "$25 Mn",
+   "roundType": "",
+   "investors": [
+    "Temasek"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Probus",
+   "sector": "Fintech",
+   "subsector": "Insurtech",
+   "businessModel": "B2C",
+   "amountUsdMn": 7,
+   "amountRaw": "$7 Mn",
+   "roundType": "",
+   "investors": [
+    "Pentara Capital"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Aktoria Robotics",
+   "sector": "Advanced Hardware",
+   "subsector": "Robotics",
+   "businessModel": "B2B",
+   "amountUsdMn": 6,
+   "amountRaw": "$6 Mn",
+   "roundType": "Seed",
+   "investors": [
+    "Accel",
+    "Y Combinator",
+    "Pioneer Fund",
+    "Duke Capital Partners"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-15",
+   "name": "Creme Castle",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 5,
+   "amountRaw": "$5 Mn",
+   "roundType": "Series A",
+   "investors": [
+    "Sharrp Ventures",
+    "AYRA Ventures",
+    "Daksham Growth Ventures",
+    "V3 Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-15",
+   "name": "humanizetech.ai",
+   "sector": "AI",
+   "subsector": "Application Layer",
+   "businessModel": "B2B",
+   "amountUsdMn": 2.7,
+   "amountRaw": "$2.7 Mn",
+   "roundType": "",
+   "investors": [
+    "IAN Alpha Fund",
+    "IAN Angel Fund"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": true,
+   "aiLayer": "application",
+   "isAIService": true,
+   "website": null
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Skillmatics",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 65,
+   "amountRaw": "$65 Mn",
+   "roundType": "",
+   "investors": [
+    "Premji Invest",
+    "Asiana Fund",
+    "Sofina"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Nabhdrishti Aerospace",
+   "sector": "Advanced Hardware",
+   "subsector": "Aerial Vehicles",
+   "businessModel": "B2B, B2G",
+   "amountUsdMn": 8.3,
+   "amountRaw": "$8.3 Mn",
+   "roundType": "Pre-Series A",
+   "investors": [
+    "35North Ventures",
+    "Ronnie Screwvala",
+    "Navam Capital",
+    "Accel",
+    "IIMA Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-14",
+   "name": "ASTRM Intelligence Labs",
+   "sector": "Advanced Hardware",
+   "subsector": "Defence Tech",
+   "businessModel": "B2B, B2G",
+   "amountUsdMn": 8.3,
+   "amountRaw": "$8.3 Mn",
+   "roundType": "",
+   "investors": [
+    "Elevation Capital",
+    "Mukesh Bansal"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-14",
+   "name": "FreeFly",
+   "sector": "Health Tech",
+   "subsector": "Fitness & Wellness",
+   "businessModel": "B2C",
+   "amountUsdMn": 2.2,
+   "amountRaw": "$2.2 Mn",
+   "roundType": "Pre-Seed",
+   "investors": [
+    "OTP Ventures",
+    "Centre Court Capital",
+    "WestBridge Capital",
+    "Swiggy co-founders"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Vaani AI Research",
+   "sector": "AI",
+   "subsector": "Foundation Model/ LLM",
+   "businessModel": "B2B",
+   "amountUsdMn": 1,
+   "amountRaw": "$1 Mn",
+   "roundType": "",
+   "investors": [
+    "Bajaj Finance"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": true,
+   "aiLayer": "foundation",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Shortgun Games",
+   "sector": "Media & Entertainment",
+   "subsector": "Gaming",
+   "businessModel": "B2C",
+   "amountUsdMn": null,
+   "amountRaw": "-",
+   "roundType": "",
+   "investors": [
+    "Navyug Global Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
    "website": null
   },
   {
@@ -13296,7 +13841,7 @@
    "isAI": true,
    "aiLayer": "application",
    "isAIService": true,
-   "website": "https://demoverse.ai/"
+   "website": null
   },
   {
    "date": "2026-09-18",
@@ -15640,7 +16185,7 @@
    "isAI": true,
    "aiLayer": "application",
    "isAIService": true,
-   "website": "https://www.pinegap.ai/home"
+   "website": "https://www.pinegap.ai/"
   },
   {
    "date": "2026-08-05",
@@ -21651,7 +22196,7 @@
    "isAI": true,
    "aiLayer": "application",
    "isAIService": true,
-   "website": "https://www.satarkai.com/"
+   "website": "https://www.satarkai.in/"
   },
   {
    "date": "2026-04-03",
