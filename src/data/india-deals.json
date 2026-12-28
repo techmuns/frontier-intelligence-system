@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-21",
- "windowStart": "2025-12-21",
+ "generatedAt": "2026-12-28",
+ "windowStart": "2025-12-28",
  "windowMonths": 12,
  "source": "Inc42 Funding Galore weekly roundups",
  "sourceUrl": "https://inc42.com/tag/funding-galore/",
  "summary": {
-  "windowStart": "2025-12-21",
+  "windowStart": "2025-12-28",
   "windowMonths": 12,
-  "totalDeals": 937,
-  "aiDeals": 138,
-  "serviceDeals": 107,
-  "serviceCompanies": 105,
-  "serviceInvestors": 258,
-  "serviceRoundValueUsdMn": 897.6,
-  "serviceDisclosedDeals": 102,
-  "serviceUndisclosedDeals": 5,
+  "totalDeals": 946,
+  "aiDeals": 140,
+  "serviceDeals": 109,
+  "serviceCompanies": 107,
+  "serviceInvestors": 260,
+  "serviceRoundValueUsdMn": 901.7,
+  "serviceDisclosedDeals": 103,
+  "serviceUndisclosedDeals": 6,
   "medianServiceRoundUsdMn": 4,
   "stages": [
    {
@@ -31,7 +31,7 @@
    },
    {
     "stage": "Series A",
-    "count": 24
+    "count": 25
    },
    {
     "stage": "Series B",
@@ -39,17 +39,10 @@
    },
    {
     "stage": "Other",
-    "count": 23
+    "count": 24
    }
   ],
   "monthly": [
-   {
-    "month": "2025-12",
-    "all": 7,
-    "ai": 0,
-    "service": 0,
-    "serviceUsdMn": 0
-   },
    {
     "month": "2026-01",
     "all": 104,
@@ -129,10 +122,10 @@
    },
    {
     "month": "2026-12",
-    "all": 68,
-    "ai": 7,
-    "service": 4,
-    "serviceUsdMn": 17.1
+    "all": 84,
+    "ai": 9,
+    "service": 6,
+    "serviceUsdMn": 21.2
    },
    {
     "month": "2926-10",
@@ -321,9 +314,9 @@
    "disclosedBets": 6,
    "roundValueUsdMn": 34.7,
    "medianRoundUsdMn": 5.3,
-   "allDeals": 25,
+   "allDeals": 24,
    "aiDeals": 6,
-   "aiShare": 24,
+   "aiShare": 25,
    "stages": [
     {
      "stage": "Pre-seed",
@@ -406,9 +399,9 @@
    "disclosedBets": 5,
    "roundValueUsdMn": 82,
    "medianRoundUsdMn": 15,
-   "allDeals": 31,
+   "allDeals": 30,
    "aiDeals": 6,
-   "aiShare": 19,
+   "aiShare": 20,
    "stages": [
     {
      "stage": "Series A",
@@ -671,7 +664,7 @@
      "amountUsdMn": 5,
      "stage": "Seed",
      "source": "https://inc42.com/buzz/from-mozark-to-captain-fresh-indian-startups-raised-207-mn-this-week/",
-     "website": "https://coreworks.in/"
+     "website": "https://coreworksai.com/"
     }
    ]
   },
@@ -951,9 +944,9 @@
    "disclosedBets": 3,
    "roundValueUsdMn": 17,
    "medianRoundUsdMn": 6,
-   "allDeals": 11,
+   "allDeals": 12,
    "aiDeals": 4,
-   "aiShare": 36,
+   "aiShare": 33,
    "stages": [
     {
      "stage": "Seed",
@@ -1049,9 +1042,9 @@
    "disclosedBets": 2,
    "roundValueUsdMn": 10.3,
    "medianRoundUsdMn": 5.2,
-   "allDeals": 16,
+   "allDeals": 15,
    "aiDeals": 5,
-   "aiShare": 31,
+   "aiShare": 33,
    "stages": [
     {
      "stage": "Pre-seed",
@@ -3226,7 +3219,7 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 15,
    "medianRoundUsdMn": 15,
-   "allDeals": 13,
+   "allDeals": 12,
    "aiDeals": 1,
    "aiShare": 8,
    "stages": [
@@ -4038,9 +4031,9 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 10,
    "medianRoundUsdMn": 10,
-   "allDeals": 3,
+   "allDeals": 4,
    "aiDeals": 1,
-   "aiShare": 33,
+   "aiShare": 25,
    "stages": [
     {
      "stage": "Series B",
@@ -5279,6 +5272,35 @@
    ]
   },
   {
+   "name": "upGrad",
+   "key": "upgrad",
+   "bets": 1,
+   "disclosedBets": 1,
+   "roundValueUsdMn": 4.1,
+   "medianRoundUsdMn": 4.1,
+   "allDeals": 1,
+   "aiDeals": 1,
+   "aiShare": 100,
+   "stages": [
+    {
+     "stage": "Other",
+     "count": 1
+    }
+   ],
+   "firstBet": "2026-12-21",
+   "lastBet": "2026-12-21",
+   "companies": [
+    {
+     "name": "Lymph Labs",
+     "date": "2026-12-21",
+     "amountUsdMn": 4.1,
+     "stage": "Other",
+     "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+     "website": "https://lymphlabs.ai/"
+    }
+   ]
+  },
+  {
    "name": "Multiply",
    "key": "multiply",
    "bets": 1,
@@ -5430,9 +5452,9 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 3.4,
    "medianRoundUsdMn": 3.4,
-   "allDeals": 1,
+   "allDeals": 2,
    "aiDeals": 1,
-   "aiShare": 100,
+   "aiShare": 50,
    "stages": [
     {
      "stage": "Pre-Series A",
@@ -5656,15 +5678,15 @@
    ]
   },
   {
-   "name": "Capital A",
+   "name": "Capital-A",
    "key": "capitala",
    "bets": 1,
    "disclosedBets": 1,
    "roundValueUsdMn": 3,
    "medianRoundUsdMn": 3,
-   "allDeals": 4,
+   "allDeals": 5,
    "aiDeals": 1,
-   "aiShare": 25,
+   "aiShare": 20,
    "stages": [
     {
      "stage": "Seed",
@@ -6619,9 +6641,9 @@
    "disclosedBets": 1,
    "roundValueUsdMn": 2.2,
    "medianRoundUsdMn": 2.2,
-   "allDeals": 6,
+   "allDeals": 5,
    "aiDeals": 1,
-   "aiShare": 17,
+   "aiShare": 20,
    "stages": [
     {
      "stage": "Other",
@@ -7391,7 +7413,7 @@
      "amountUsdMn": 0.6,
      "stage": "Pre-seed",
      "source": "https://inc42.com/buzz/from-ultraviolette-automotive-to-galaxeye-indian-startups-raised-over-203-mn-this-week/",
-     "website": null
+     "website": "https://demoverse.ai/"
     }
    ]
   },
@@ -7420,7 +7442,7 @@
      "amountUsdMn": 0.6,
      "stage": "Pre-seed",
      "source": "https://inc42.com/buzz/from-ultraviolette-automotive-to-galaxeye-indian-startups-raised-over-203-mn-this-week/",
-     "website": null
+     "website": "https://demoverse.ai/"
     }
    ]
   },
@@ -8353,6 +8375,35 @@
    ]
   },
   {
+   "name": "IndiGo Ventures",
+   "key": "indigoventures",
+   "bets": 1,
+   "disclosedBets": 0,
+   "roundValueUsdMn": 0,
+   "medianRoundUsdMn": null,
+   "allDeals": 3,
+   "aiDeals": 1,
+   "aiShare": 33,
+   "stages": [
+    {
+     "stage": "Series A",
+     "count": 1
+    }
+   ],
+   "firstBet": "2026-12-21",
+   "lastBet": "2026-12-21",
+   "companies": [
+    {
+     "name": "NuPlay AI",
+     "date": "2026-12-21",
+     "amountUsdMn": null,
+     "stage": "Series A",
+     "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+     "website": "https://www.nuplay.ai/"
+    }
+   ]
+  },
+  {
    "name": "Sweetwater Private Equity",
    "key": "sweetwaterprivateequity",
    "bets": 1,
@@ -8429,6 +8480,314 @@
    "aiLayer": "application",
    "isAIService": true,
    "website": null
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Zouk",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 14.6,
+   "amountRaw": "$14.6 Mn",
+   "roundType": "Series C",
+   "investors": [
+    "Tata Capital Growth Fund III",
+    "Stellaris Venture Partners",
+    "Aavishkaar Capital",
+    "Sharrp Ventures",
+    "Mihir Gadani",
+    "Aarti Gill"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Meine Electric",
+   "sector": "Clean Tech",
+   "subsector": "Climate Tech",
+   "businessModel": "B2B",
+   "amountUsdMn": 2.7,
+   "amountRaw": "$2.7 Mn",
+   "roundType": "",
+   "investors": [
+    "RDI Scheme"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Five Lasercut",
+   "sector": "Enterprise Services",
+   "subsector": "Manufacturing Solutions",
+   "businessModel": "B2B",
+   "amountUsdMn": 2.2,
+   "amountRaw": "$2.2 Mn",
+   "roundType": "",
+   "investors": [
+    "Negen Capital"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Mainrōse",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 1.6,
+   "amountRaw": "$1.6 Mn",
+   "roundType": "",
+   "investors": [
+    "Unilever Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-23",
+   "name": "HOCCO",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 49.5,
+   "amountRaw": "$49.5 Mn*",
+   "roundType": "",
+   "investors": [
+    "Sofina"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-23",
+   "name": "Bounce",
+   "sector": "Clean Tech",
+   "subsector": "Electric Vehicles",
+   "businessModel": "B2C",
+   "amountUsdMn": 27,
+   "amountRaw": "$27 Mn",
+   "roundType": "",
+   "investors": [
+    "Sofina",
+    "Eicher Motors",
+    "Razor Capital",
+    "Accel",
+    "B Capital"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Traya",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 54,
+   "amountRaw": "$54 Mn*",
+   "roundType": "Series C",
+   "investors": [
+    "Verlinvest"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Metafin",
+   "sector": "Fintech",
+   "subsector": "Lending Tech",
+   "businessModel": "B2C",
+   "amountUsdMn": 16.2,
+   "amountRaw": "$16.2 Mn",
+   "roundType": "Series B",
+   "investors": [
+    "Lightrock"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Decapods",
+   "sector": "Agritech",
+   "subsector": "Farmtech",
+   "businessModel": "B2B",
+   "amountUsdMn": 1,
+   "amountRaw": "$1 Mn",
+   "roundType": "Pre-Series A",
+   "investors": [
+    "Priya Parthasarathy",
+    "Ikemori Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-22",
+   "name": "Zoomedo",
+   "sector": "Health Tech",
+   "subsector": "In-Clinic Healthcare",
+   "businessModel": "B2B2C",
+   "amountUsdMn": 0.35,
+   "amountRaw": "$350K",
+   "roundType": "Pre-Seed",
+   "investors": [
+    "Nirmal Gehlot",
+    "Tarun Gehlot"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Yu Foods",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 7,
+   "amountRaw": "$7 Mn",
+   "roundType": "",
+   "investors": [
+    "Capitar Ventures",
+    "Asian Paints",
+    "Ashish Kacholia"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Lymph Labs",
+   "sector": "AI",
+   "subsector": "Application Layer",
+   "businessModel": "B2B",
+   "amountUsdMn": 4.1,
+   "amountRaw": "$4.1 Mn",
+   "roundType": "",
+   "investors": [
+    "upGrad"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": true,
+   "aiLayer": "application",
+   "isAIService": true,
+   "website": "https://lymphlabs.ai/"
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Kharesiya Brands",
+   "sector": "Ecommerce",
+   "subsector": "House of Brands",
+   "businessModel": "B2C",
+   "amountUsdMn": 2.2,
+   "amountRaw": "$2.2 Mn",
+   "roundType": "",
+   "investors": [
+    "FAAD",
+    "Nandan Capital"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Nootie",
+   "sector": "Ecommerce",
+   "subsector": "D2C",
+   "businessModel": "B2C",
+   "amountUsdMn": 1.2,
+   "amountRaw": "$1.2 Mn",
+   "roundType": "",
+   "investors": [
+    "Kairon Capital",
+    "Divisa Family Office",
+    "Rohit Chawla",
+    "Sifat Khurana",
+    "Anant Daga",
+    "Arihant Patni"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Epicure Robotics",
+   "sector": "Advanced Hardware",
+   "subsector": "Robotics",
+   "businessModel": "B2B",
+   "amountUsdMn": 1,
+   "amountRaw": "$1 Mn",
+   "roundType": "Pre-Seed",
+   "investors": [
+    "Anicut Capital",
+    "Capital-A"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": false,
+   "aiLayer": "",
+   "isAIService": false,
+   "website": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "NuPlay AI",
+   "sector": "AI",
+   "subsector": "Application Layer",
+   "businessModel": "B2B",
+   "amountUsdMn": null,
+   "amountRaw": "-",
+   "roundType": "Series A **",
+   "investors": [
+    "IndiGo Ventures"
+   ],
+   "source": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+   "isAI": true,
+   "aiLayer": "application",
+   "isAIService": true,
+   "website": "https://www.nuplay.ai/"
   },
   {
    "date": "2026-12-18",
@@ -13841,7 +14200,7 @@
    "isAI": true,
    "aiLayer": "application",
    "isAIService": true,
-   "website": null
+   "website": "https://demoverse.ai/"
   },
   {
    "date": "2026-09-18",
@@ -22196,7 +22555,7 @@
    "isAI": true,
    "aiLayer": "application",
    "isAIService": true,
-   "website": "https://www.satarkai.in/"
+   "website": "https://www.satarkai.com/"
   },
   {
    "date": "2026-04-03",
@@ -23834,7 +24193,7 @@
    "isAI": true,
    "aiLayer": "application",
    "isAIService": true,
-   "website": "https://coreworks.in/"
+   "website": "https://coreworksai.com/"
   },
   {
    "date": "2026-03-10",
@@ -27021,146 +27380,6 @@
     "Trifecta Capital"
    ],
    "source": "https://inc42.com/buzz/from-arya-ag-to-knight-fintech-indian-startups-raised-104-mn-this-week/",
-   "isAI": false,
-   "aiLayer": "",
-   "isAIService": false,
-   "website": null
-  },
-  {
-   "date": "2025-12-25",
-   "name": "Oppam",
-   "sector": "Health Tech",
-   "subsector": "Therapy",
-   "businessModel": "B2C",
-   "amountUsdMn": 0.17,
-   "amountRaw": "$170K",
-   "roundType": "Seed",
-   "investors": [
-    "Phoenix Angels",
-    "Sandeep Balaji"
-   ],
-   "source": "https://inc42.com/buzz/from-coreel-technologies-to-powerup-money-indian-startups-raised-49-mn-this-week/",
-   "isAI": false,
-   "aiLayer": "",
-   "isAIService": false,
-   "website": null
-  },
-  {
-   "date": "2025-12-24",
-   "name": "MagicDecor",
-   "sector": "Ecommerce",
-   "subsector": "D2C",
-   "businessModel": "B2C",
-   "amountUsdMn": null,
-   "amountRaw": "-",
-   "roundType": "",
-   "investors": [
-    "Pidilite Ventures"
-   ],
-   "source": "https://inc42.com/buzz/from-coreel-technologies-to-powerup-money-indian-startups-raised-49-mn-this-week/",
-   "isAI": false,
-   "aiLayer": "",
-   "isAIService": false,
-   "website": null
-  },
-  {
-   "date": "2025-12-23",
-   "name": "CoreEL Technologies",
-   "sector": "Advanced Hardware",
-   "subsector": "Defence Tech",
-   "businessModel": "B2B",
-   "amountUsdMn": 30,
-   "amountRaw": "$30 Mn",
-   "roundType": "Series B",
-   "investors": [
-    "ValueQuest Scale Fund",
-    "360 ONE Asset Management"
-   ],
-   "source": "https://inc42.com/buzz/from-coreel-technologies-to-powerup-money-indian-startups-raised-49-mn-this-week/",
-   "isAI": false,
-   "aiLayer": "",
-   "isAIService": false,
-   "website": null
-  },
-  {
-   "date": "2025-12-23",
-   "name": "Prosperr.io",
-   "sector": "Fintech",
-   "subsector": "Regulation & Compliance Tech",
-   "businessModel": "B2B",
-   "amountUsdMn": 4,
-   "amountRaw": "$4 Mn",
-   "roundType": "Seed",
-   "investors": [
-    "Jungle Ventures",
-    "Yatra Angel Network",
-    "Sadev Ventures"
-   ],
-   "source": "https://inc42.com/buzz/from-coreel-technologies-to-powerup-money-indian-startups-raised-49-mn-this-week/",
-   "isAI": false,
-   "aiLayer": "",
-   "isAIService": false,
-   "website": null
-  },
-  {
-   "date": "2025-12-23",
-   "name": "Naxatra Labs",
-   "sector": "Clean Tech",
-   "subsector": "Electric Vehicles",
-   "businessModel": "B2B",
-   "amountUsdMn": 3,
-   "amountRaw": "$3 Mn",
-   "roundType": "Pre-Series A",
-   "investors": [
-    "Rainmatter",
-    "Vijay Shekhar Sharma",
-    "Aloke Bajpai",
-    "Mohit Tandon",
-    "Narayan GV",
-    "Hemant Daga"
-   ],
-   "source": "https://inc42.com/buzz/from-coreel-technologies-to-powerup-money-indian-startups-raised-49-mn-this-week/",
-   "isAI": false,
-   "aiLayer": "",
-   "isAIService": false,
-   "website": null
-  },
-  {
-   "date": "2025-12-22",
-   "name": "PowerUp Money",
-   "sector": "Fintech",
-   "subsector": "Investment Tech",
-   "businessModel": "B2C",
-   "amountUsdMn": 12,
-   "amountRaw": "$12 Mn",
-   "roundType": "Series A",
-   "investors": [
-    "Peak XV Partners",
-    "Accel",
-    "Blume Ventures",
-    "Kae Capital",
-    "8i Ventures",
-    "DeVC"
-   ],
-   "source": "https://inc42.com/buzz/from-coreel-technologies-to-powerup-money-indian-startups-raised-49-mn-this-week/",
-   "isAI": false,
-   "aiLayer": "",
-   "isAIService": false,
-   "website": null
-  },
-  {
-   "date": "2025-12-22",
-   "name": "Supply6",
-   "sector": "Ecommerce",
-   "subsector": "D2C",
-   "businessModel": "B2C",
-   "amountUsdMn": null,
-   "amountRaw": "-",
-   "roundType": "",
-   "investors": [
-    "Kriti Sanon"
-   ],
-   "source": "https://inc42.com/buzz/from-coreel-technologies-to-powerup-money-indian-startups-raised-49-mn-this-week/",
    "isAI": false,
    "aiLayer": "",
    "isAIService": false,
